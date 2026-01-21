@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Квиз: Дистанционное управление роботом</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="orbs" aria-hidden="true">
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <div class="orb"></div>
+  </div>
+
+  <main class="app">
+    <header class="top">
+      <div class="title">
+        <h1>Квиз: дистанционное управление роботом</h1>
+        <p>Ответь на вопрос → нажми «Продолжить» → следующий вопрос.</p>
+      </div>
+
+      <div class="badge" title="Очки">
+        <span class="dot"></span>
+        <div class="badgeText">
+          <small>Очки</small>
+          <strong id="scoreMini">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="progressWrap">
+        <div class="progressRow">
+          <span id="counterText">Вопрос 1 из 5</span>
+          <span id="hintText">Выбери один вариант</span>
+        </div>
+        <div class="bar"><i id="progressFill"></i></div>
+      </div>
+
+      <div class="stage">
+        <div id="panelHost"></div>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+
+      <footer class="footer">
+        <button id="prevBtn" class="btn ghost" type="button">Назад</button>
+        <button id="nextBtn" class="btn" type="button" disabled>Продолжить</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
